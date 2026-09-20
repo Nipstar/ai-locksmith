@@ -5,7 +5,7 @@
 Marketing site for **AI Receptionist for Locksmiths** — a UK-wide locksmith vertical from Antek Automation targeting the locksmith AI-receptionist / answering-service search cluster.
 
 **Live domain:** aireceptionistforlocksmiths.co.uk
-**Repo:** github.com/Nipstar/locksmiths-ai
+**Repo:** github.com/Nipstar/ai-locksmith
 
 **Repo type:** UK-wide locksmith vertical site. NOT a location satellite. Sibling to aiforelectricians.co.uk, aiforplumbers.co.uk and aireceptionistforlawfirms.co.uk — all SPOKES of the national receptionist hub at aivoiceagentreceptionist.co.uk.
 
@@ -75,4 +75,4 @@ Footer: Antek parent + hub + aiforelectricians.co.uk + aiforplumbers.co.uk + air
 
 ## Deployment
 
-Static — push to any host. GitHub: `github.com/Nipstar/locksmiths-ai`, branch `main`.
+Static — push to any host. GitHub: `github.com/Nipstar/ai-locksmith`, branch `main`.

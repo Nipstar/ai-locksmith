@@ -33,7 +33,7 @@ Marketing site for **AI Receptionist for Locksmiths** — a UK-wide locksmith ve
 
 1. The AI answers calls, qualifies and books — it does NOT attend jobs, cut keys or perform locksmith work.
 2. Do NOT claim Antek/the AI is MLA-approved, DBS-checked or insurance-backed. Those are the locksmith customer's credentials — reference as AUDIENCE credentials only (copy/FAQ/schema).
-3. No invented locksmith client, case study, testimonial or results figure. Demo strip is generic with TODO flags (HTML comments) for Andy to add a real locksmith reference + demo phone number. The Bolt chat-iframe demo (boltelectrical.uk — a generic UK trade site) is inherited from the template; the plumbing Retell orb + phone demo were deliberately NOT carried over.
+3. No invented locksmith client, case study, testimonial or results figure. Demo strip shows our own demo locksmith site (locks.3au.co.uk, screenshot `images/locks.webp`) with TODO flags (HTML comments) for Andy to add a real locksmith reference + demo phone number. Chat demo = iframe of locks.3au.co.uk; voice demo = iframe of the Retell orb (`agent.retellai.com/orb/agent_6870500a38d31a3c9fece26d00`). Both open in the one `#demoModal` via `window.openChatDemo()` / `window.openVoiceDemo()`.
 4. British English. "30+ years" is always attributed to **Andy Norman**, never the company. Pricing stays vague — "book a call for a quote".
 
 ## Architecture
@@ -43,7 +43,7 @@ Marketing site for **AI Receptionist for Locksmiths** — a UK-wide locksmith ve
 2. Body sections: `hero`, `pain-points`, `services`, `demo`, `how-it-works`, `who-we-help` (8 locksmith-type cards), `why-us`, `founder`, `faq`, `contact`
 3. About-micro (SEO-dense paragraph)
 4. Footer (Antek parent + hub + electricians + plumbers + law-firms)
-5. Bolt chat demo modal + scripts at end of body
+5. Demo modal (chat iframe + Retell voice orb iframe) + scripts at end of body
 
 ## Schema
 
@@ -61,7 +61,7 @@ Every FAQ must appear identically in BOTH the visible accordion AND the FAQPage 
 
 ## .htaccess
 
-Verbatim from plumbers-ai: HTTPS, /index.html -> /, HSTS + security headers, Permissions-Policy microphone for `self` + `https://boltelectrical.uk` (Bolt demo iframe).
+Verbatim from plumbers-ai: HTTPS, /index.html -> /, HSTS + security headers, Permissions-Policy microphone for `self` + `https://locks.3au.co.uk` + `https://agent.retellai.com` (demo iframes).
 
 ## Internal Linking
 
@@ -70,7 +70,7 @@ Footer: Antek parent + hub + aiforelectricians.co.uk + aiforplumbers.co.uk + air
 ## Open TODOs (Andy)
 
 - Real locksmith demo phone number + named locksmith reference (demo strip + FAQ 10).
-- Locksmith-specific Bolt chat demo to replace boltelectrical.uk.
+- locks.3au.co.uk demo site still has placeholder `<title>My Company` and `data-agent-id="agent_locksmith_demo_placeholder"` on its Retell widget.
 - `logo.svg` referenced by schema (same as plumbers-ai) — check it exists on the domain.
 
 ## Deployment

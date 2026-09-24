@@ -33,7 +33,7 @@
 - Emergency triage: home and car lockouts, snapped keys, break-ins and forced-entry lock replacement flagged urgent with text/call escalation
 - Books jobs into Google Calendar, Outlook, Calendly, Jobber, ServiceM8, Tradify, Commusoft and most UK booking + job-management tools
 - Calls and transcripts handled confidentially, UK GDPR-compliant, DPA on request
-- Live demo: AI chat demo on the site (runs on a UK trade-business site); voice demo walked through on the free discovery call
+- Live demo: AI chat demo (iframe of our demo locksmith site) and in-browser voice agent demo (Retell orb), both on the page
 - Built on Retell AI by Certified Partner Antek Automation
 - No long-term contracts
 
@@ -102,7 +102,7 @@ We deliver an AI answering service for locksmiths + AI chat receptionist + job w
 Pricing is bespoke per locksmith business and depends on call volume, complexity and integrations. Book a call for a quote — clear and no-obligation. No long-term contracts.
 
 ### Demo
-- Live AI chat demo on the site (runs on a UK trade-business site, not a locksmith's)
+- Live AI chat demo and in-browser voice agent demo on the site (our demo locksmith site)
 - Voice demo for locksmith calls walked through on the free discovery call
 - Powered by Retell AI
 

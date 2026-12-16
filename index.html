@@ -2446,11 +2446,11 @@
           target: 'locks.3au.co.uk'
         },
         voice: {
-          src: 'https://agent.retellai.com/orb/agent_6870500a38d31a3c9fece26d00?token=c6c8d3f84f33f3e4e8138509ed827929',
-          title: 'Live AI voice agent — tap the orb, allow your mic and talk to it like a customer would',
+          src: 'https://www.antekautomation.com/demo/locksmith?from=aireceptionistforlocksmiths.co.uk',
+          title: 'Live AI voice agent — tap Start talking, allow your mic and talk to it like a customer would',
           bg: '#0a0f1c',
           event: 'demo_voice_open',
-          target: 'retell-orb'
+          target: 'antek-demo'
         }
       };
 
@@ -2472,7 +2472,7 @@
         modal.setAttribute('aria-hidden', 'true');
         document.body.style.overflow = '';
         // stop the voice session / mic when closed
-        if (frame.src.indexOf('agent.retellai.com') !== -1) frame.src = 'about:blank';
+        if (frame.src.indexOf('antekautomation.com/demo/') !== -1) frame.src = 'about:blank';
       }
       window.openChatDemo = function () { open('chat'); };
       window.openVoiceDemo = function () { open('voice'); };

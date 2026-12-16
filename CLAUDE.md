@@ -61,7 +61,7 @@ Every FAQ must appear identically in BOTH the visible accordion AND the FAQPage 
 
 ## .htaccess
 
-Verbatim from plumbers-ai: HTTPS, /index.html -> /, HSTS + security headers, Permissions-Policy microphone for `self` + `https://locks.3au.co.uk` + `https://agent.retellai.com` (demo iframes).
+Verbatim from plumbers-ai: HTTPS, /index.html -> /, HSTS + security headers, Permissions-Policy microphone for `self` + `https://locks.3au.co.uk` + `https://www.antekautomation.com` (demo iframes).
 
 ## Internal Linking
 
